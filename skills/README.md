@@ -35,6 +35,9 @@ auto-update; re-check occasionally.
 | --- | --- | --- | --- |
 | humanizer | [blader/humanizer](https://github.com/blader/humanizer) | vendored in this repo (`humanizer/`) | re-pull upstream, strip `.git`, run `python3 humanizer/scripts/validate-package.py` |
 | simplify | adapted from Addy Osmani's [agent-skills](https://github.com/addyosmani/agent-skills) | this repo (`simplify/`) | one-time adaptation; diff upstream manually when it drifts |
+| run-tests, test-anti-patterns, assertion-quality, dotnet-webapi, optimizing-ef-core-queries, analyzing-dotnet-performance, dotnet-breaking-changes, convert-to-cpm, directory-build-organization, migrate-dotnet9-to-dotnet10, migrate-nullable-references | [dotnet/skills](https://github.com/dotnet/skills) `plugins/<plugin>/skills/<name>` @ `9eaf7c5` (MIT) | vendored in this repo, one folder per skill | re-pull each folder from upstream, keep the added `LICENSE`, skip `.agent.md` files |
+| ui-ux-pro-max, design-system | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) `.claude/skills/<name>` @ `11ca2b3` (MIT) | vendored in this repo | re-pull, strip `.git` and `__pycache__`, keep the added `LICENSE`, run upstream `scripts/validate-csv.py` |
+| dotnet plugin (C# language server) | [dotnet/skills](https://github.com/dotnet/skills) marketplace | installed around this repo (Claude Code and Copilot only) | `/plugin marketplace add dotnet/skills`, then `/plugin update dotnet@dotnet-agent-skills` |
 
 
 ## Rules
