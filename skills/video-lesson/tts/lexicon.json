@@ -1,0 +1,11 @@
+{
+  "pt": {
+    "SQLite": "esse-quê-éle láite",
+    "WAL": "uól",
+    "write-ahead log": "ráit arréd lóg",
+    "commit": "cômit",
+    "checkpoint": "tchéc-póint",
+    "busy_timeout": "bízi taimáut",
+    "busy timeout": "bízi taimáut"
+  }
+}
